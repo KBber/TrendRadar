@@ -1,3 +1,10 @@
+
+**热点聚合 · News monitoring**
+
+Windows 在仓库根目录运行 [`tools/start.cmd`](tools/start.cmd)，验证 Docker Compose 配置，不启动定时任务。
+
+从 [`docker/docker-compose.yml`](docker/docker-compose.yml) 开始。先检查 Compose 配置，启用抓取和推送前核对订阅源及通知目标。 [协作与版本规范](AGENTS.md)
+
 <div align="center" id="trendradar">
 
 <a href="https://github.com/sansan0/TrendRadar" title="TrendRadar">
